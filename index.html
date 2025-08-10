@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script defer src="js.js"></script>
+    <link rel="stylesheet" href="styles/styles.css">
+</head>
+<body>
+    <h1>Budget Tracker</h1>
+    <div class="box">
+        <form class="income_form">
+            <label for="add_income">Type your Income:</label>
+            <input type="number" id="incomeID" name="income" placeholder="Work: ">
+            <input type="number" id="incomeID1" name="income" placeholder="Side-Hustle: ">
+            <input type="number" id="incomeID2" name="income" placeholder="Gifts: ">
+
+            <!--Add-->
+            <button type="button" onclick="copyText()">Add</button>
+
+        </form>
+        <form class="expenses_form">
+            <label for="add_expenses">Type your Expenses:</label>
+            <input type="number" id="expensesID" name="expense" placeholder="House Rent: ">
+            <input type="number" id="expensesID1" name="expense" placeholder="Phone Bill: ">
+            <input type="number" id="expensesID2" name="expense" placeholder="Wifi Bill: ">
+            <!--Add-->
+            <button type="button" onclick="copyText1()">Add</button>
+        </form>
+
+        <form class="Total_Income">
+            <label for="add_income">Total Income:</label>
+            <input type="number" id="totalIncome" name="totalincome" placeholder="0">
+        </form>
+         <form class="Totalt_Expenses">
+            <label for="add_income">Total Expenses:</label>
+            <input type="number" id="totalExpenses" name="totalexpenses" placeholder="0">
+        </form>
+
+        <!--Calculate-->
+        <form class="total_calculate">
+            <label for="add_income">Total:</label>
+            <input type="number" id="totalAmount" name="totalamount" placeholder="0" readonly>
+        </form>
+         <button onclick="calculate()" class="button_cal">Calculate</button>
+    </div>
+    
+</body>
+</html>

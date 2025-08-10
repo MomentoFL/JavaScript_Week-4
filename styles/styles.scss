@@ -1,0 +1,50 @@
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    background: rgb(2, 219, 153);
+}
+
+@mixin gradient() {
+    background: linear-gradient(lightpink, lightblue);
+}
+
+body {
+    @include gradient();
+    
+    justify-content: center;
+    min-height: 100vh; 
+    margin: 0;
+}
+
+
+.button_cal {
+    margin: 25px;
+    padding: 10px 25px;
+}
+
+h1{
+    text-align: center;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+.box {
+    background-color: rgb(249, 243, 243);
+    width: 300px;
+    border: 15px solid rgb(0, 0, 0);
+    padding: 50px;
+    margin: auto;
+}
+
+$primaryColor: rgb(20, 249, 20);
+
+button {
+    background: $primaryColor;
+}
