@@ -15,6 +15,18 @@ const incomeCal = {
 
 function copyText() {
     incomeCal.calculateTotalincome();
+
+    const input = document.getElementById("incomeID");
+    const error = document.getElementById("errorMsg");
+
+    if (input.value.trim()=== "") {
+        error.textContent = "Please type a number.";
+        input.focus();
+        return;
+    } else {
+        return true;
+    }
+
 }
 
 const expenseCal = {
@@ -29,11 +41,21 @@ const expenseCal = {
     document.getElementById("totalExpenses").value = this.totalExpense;
     }
 
-
 };
 
 function copyText1() {
     expenseCal.calculateTotalexpense();
+
+    const input = document.getElementById("expensesID");
+    const error = document.getElementById("errorMsg1");
+
+    if (input.value.trim()=== "") {
+        error.textContent = "Please type a number.";
+        return;
+    } else {
+        return true;
+    }
+
 }
 
 
@@ -43,6 +65,8 @@ function calculate() {
 
     document.getElementById("totalAmount").value = incomeAmount - expensesAmount;
 }
+
+
 
 
 

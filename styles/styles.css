@@ -16,6 +16,11 @@ body {
   margin: 0;
 }
 
+.error {
+  color: red;
+  font-size: 1vw;
+}
+
 .button_cal {
   margin: 25px;
   padding: 10px 25px;
